@@ -2,7 +2,7 @@
 
 A single-page concept website for an Italian restaurant, built with HTML, CSS, and JavaScript and hosted on GitHub Pages.
 
-- **Live Demo:** https://[your-username].github.io/[repo-name]/
+- **Live Demo:** https://alzeek08.github.io/Borcelle-Restaurant/
 - **Scope:** Frontend portfolio/concept project (no backend or real booking system)
 
 ## Sections
