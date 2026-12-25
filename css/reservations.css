@@ -1,0 +1,266 @@
+/* Reservations Section */
+.reservations-section {
+  background-color: #FAF6F0;
+  color: #241E1B;
+  padding: 6.5rem 2rem;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.reservations-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 4rem;
+  align-items: center;
+  min-width: 0;
+}
+
+/* Left Column: Form Card */
+.reservation-card {
+  background-color: #FDFBF7;
+  border: 1px solid #EAE2D6;
+  border-radius: 18px;
+  padding: 2.75rem 2.5rem;
+  box-shadow: 0 20px 45px rgba(36, 30, 27, 0.06);
+  min-width: 0;
+}
+
+.res-eyebrow {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #B85A3A;
+  margin-bottom: 0.6rem;
+}
+
+.res-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+  color: #1F1B18;
+  line-height: 1.15;
+  margin: 0 0 0.5rem 0;
+}
+
+.res-subtext {
+  font-size: 0.95rem;
+  color: #5A524C;
+  margin: 0 0 1.75rem 0;
+}
+
+/* Form Elements */
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #241E1B;
+  margin-bottom: 0.4rem;
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 0.95rem;
+  width: 17px;
+  height: 17px;
+  color: #8C8278;
+  pointer-events: none;
+}
+
+.booking-form input,
+.booking-form select {
+  width: 100%;
+  padding: 0.8rem 1rem 0.8rem 2.65rem;
+  background-color: #FAF7F2;
+  border: 1px solid #DFD6C9;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  color: #241E1B;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.booking-form select.no-icon-select {
+  padding-left: 1rem;
+}
+
+.booking-form input:focus,
+.booking-form select:focus {
+  border-color: #B85A3A;
+  box-shadow: 0 0 0 3px rgba(184, 90, 58, 0.12);
+}
+
+/* Submit Button with Terracotta Accent Border */
+.btn-reserve {
+  margin-top: 0.4rem;
+  width: 100%;
+  padding: 0.95rem 1.5rem;
+  background-color: #1F1B18;
+  color: #FAF6F0;
+  border: 2px solid #B85A3A;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  transition: all 0.25s ease;
+}
+
+.btn-reserve:hover {
+  background-color: #B85A3A;
+  color: #FFFFFF;
+}
+
+.btn-reserve .arrow {
+  transition: transform 0.25s ease;
+}
+
+.btn-reserve:hover .arrow {
+  transform: translateX(4px);
+}
+
+.booking-status {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #2E6F40;
+  margin: 0;
+  min-height: 1.2em;
+}
+
+.large-party-note {
+  font-size: 0.82rem;
+  color: #6B635B;
+  margin: 1rem 0 0 0;
+}
+
+/* Right Column: Courtyard Visual & Details */
+.patio-image-box {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 20px 45px rgba(36, 30, 27, 0.14);
+}
+
+.patio-image-box img {
+  width: 100%;
+  aspect-ratio: 4 / 4.3;
+  object-fit: cover;
+  display: block;
+}
+
+.patio-badge {
+  position: absolute;
+  bottom: 1.1rem;
+  left: 1.1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  background-color: rgba(250, 246, 240, 0.94);
+  backdrop-filter: blur(6px);
+  padding: 0.55rem 0.95rem;
+  border-radius: 8px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #1F1B18;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  max-width: calc(100% - 2rem);
+}
+
+.patio-badge svg {
+  width: 16px;
+  height: 16px;
+  color: #B85A3A;
+  flex-shrink: 0;
+}
+
+.venue-details {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.venue-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.86rem;
+  color: #4A443F;
+}
+
+.venue-row span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.venue-row svg {
+  width: 16px;
+  height: 16px;
+  color: #6B635B;
+  flex-shrink: 0;
+}
+
+/* Responsive Breakpoint */
+@media (max-width: 900px) {
+  .reservations-section {
+    padding: 5rem 1.5rem;
+  }
+
+  .reservations-container {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .reservation-card {
+    padding: 2rem 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .reservations-section {
+    padding: 3.75rem 1rem;
+  }
+
+  .reservation-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .patio-badge {
+    right: 0.75rem;
+    bottom: 0.75rem;
+    left: 0.75rem;
+    padding: 0.55rem 0.7rem;
+    font-size: 0.75rem;
+  }
+}
+
+@media (min-width: 1600px) {
+  .reservations-container {
+    max-width: 1440px;
+  }
+}
+
+@media (min-width: 2200px) {
+  .reservations-container {
+    max-width: 1680px;
+  }
+}

@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Borcelle Trattoria</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/restaurant_style.css">
+    <link rel="stylesheet" href="css/menu-overview.css">
+    <link rel="stylesheet" href="css/reservations.css">
+    <link rel="stylesheet" href="css/footer.css">
+
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-bold-rounded/css/uicons-bold-rounded.css'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <script>
+      if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        document.documentElement.classList.add("motion-ready");
+      }
+
+      const navigationEntry = performance.getEntriesByType("navigation")[0];
+      if (navigationEntry && navigationEntry.type === "reload") {
+        history.scrollRestoration = "manual";
+        if (location.hash) {
+          history.replaceState(history.state, "", location.pathname + location.search);
+        }
+        window.addEventListener("pageshow", () => {
+          const root = document.documentElement;
+          const previousScrollBehavior = root.style.scrollBehavior;
+          root.style.scrollBehavior = "auto";
+          window.scrollTo(0, 0);
+          root.style.scrollBehavior = previousScrollBehavior;
+        }, { once: true });
+      }
+    </script>
+
+</head>
+
+<body>
+    <!-- Hero & Navigation Section -->
+<header class="hero-section">
+  
+  <!-- Top Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      
+      <!-- Brand Logo + Wordmark -->
+      <a href="#" class="brand-logo">
+        <img src="images/white-logo.png" alt="Borcelle Cloche Emblem" class="logo-icon">
+        <div class="brand-text">
+          <span class="brand-name">BORCELLE</span>
+          <span class="brand-sub">TRATTORIA</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16"></path>
+        </svg>
+      </button>
+
+      <!-- Navigation Links -->
+      <div class="nav-right" id="primary-navigation">
+        <ul class="nav-links">
+          <li><a href="#menu-featured">Menu</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#reservations">Reservations</a></li>
+        </ul>
+        <a href="#menu-featured" class="btn-nav-outline">Order Online</a>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Hero Main Content -->
+  <div class="hero-container">
+    <div class="hero-content">
+      <span class="hero-eyebrow" data-reveal="up">EST. 1994 &middot; BORCELLE</span>
+      <h1 class="hero-heading" data-reveal="up">Where Tradition Meets the Flame</h1>
+      <p class="hero-subtext" data-reveal="up">
+        Savor authentic Neapolitan pizza and handcrafted pasta, made with passion and baked in our wood-fired brick oven.
+      </p>
+
+      <div class="hero-actions" data-reveal="up">
+        <a href="#reservations" class="btn-terracotta">
+          Reserve a Table <span class="arrow">&rarr;</span>
+        </a>
+        <a href="#menu-featured" class="btn-hero-outline">
+          Explore Menu
+        </a>
+      </div>
+    </div>
+  </div>
+
+</header>
+     
+
+
+
+   <!-- About Section -->
+<section id="about" class="about-section">
+  <div class="about-container">
+    
+    <!-- Left Column: Layered Image Collage -->
+    <div class="about-images" data-reveal="left">
+      <div class="img-main">
+        <img src="images/Making Pizza.jpeg" alt="Neapolitan pizza inside a glowing wood-fired brick oven">
+      </div>
+      <div class="img-secondary">
+        <img src="images/Hands-on-pasta.jpeg" alt="Chef shaping fresh handmade tagliatelle pasta">
+      </div>
+    </div>
+
+    <!-- Right Column: Story & Highlights -->
+    <div class="about-content" data-reveal="right">
+      <span class="eyebrow">OUR STORY</span>
+      <h2 class="about-heading">Crafted by Fire &amp; Tradition</h2>
+      
+      <p class="about-text">
+        At Borcelle, we bring the heart of Italian cuisine to your table. We create delicious meals using fresh ingredients, hand-stretched dough, and authentic flavors. Every dish is carefully prepared with passion and attention to detail. From classic favorites to our own special creations, we believe great food is best enjoyed in a warm and welcoming atmosphere.
+      </p>
+
+      <!-- 3-Column Stats Row -->
+      <div class="about-stats">
+        <div class="stat-item">
+          <strong class="stat-accent">100%</strong>
+          <span>Fresh Dough</span>
+        </div>
+        <div class="stat-item">
+          <span>Wood-Fired at</span>
+          <strong class="stat-accent">485°C</strong>
+        </div>
+        <div class="stat-item">
+          <strong class="stat-accent">Family</strong>
+          <span>Recipes</span>
+        </div>
+      </div>
+
+      <a href="#story" class="btn-outline">
+        Read Our Full Story <span class="arrow">&rarr;</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- Featured Menu Section (Dark Contrast) -->
+<section id="menu-featured" class="menu-featured-section">
+  <div class="menu-featured-container">
+    
+    <!-- Section Header -->
+    <div class="menu-header" data-reveal="up">
+      <span class="menu-eyebrow">EXPERIENCE BORCELLE</span>
+      <h2 class="menu-heading">From Our Wood Fire &amp; Kitchen</h2>
+      <p class="menu-subtext">A curated selection of our most-loved dishes and house specialties</p>
+    </div>
+
+    <!-- Layout Grid: Feature Card (Left) + List (Right) -->
+    <div class="menu-showcase-grid">
+      
+      <!-- Left: Big Feature Card -->
+      <div class="feature-card" data-reveal="left">
+        <div class="feature-img-wrapper">
+          <img src="images/pizza serving.jpg" alt="Signature Wood-Fired Pizza with bubbling mozzarella and fresh basil">
+          <div class="feature-overlay">
+            <div class="feature-info">
+              <div class="feature-meta">
+                <span class="feature-title">Signature Wood-Fired Pizza</span>
+                <span class="feature-price">$21</span>
+              </div>
+              <p class="feature-desc">Prepared with 48-hour fermented sourdough and baked at 485°C.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Stacked Specialties -->
+      <div class="menu-list">
+        
+        <!-- Item 1 -->
+        <div class="menu-item" data-reveal="up">
+          <div class="item-img">
+            <img src="images/lasagna.jpg" alt="Lasagna">
+          </div>
+          <div class="item-details">
+            <div class="item-header">
+              <h3 class="item-title">Lasagna</h3>
+              <span class="item-price">$26</span>
+            </div>
+            <p class="item-desc">Layered fresh egg pasta sheets, 8-hour slow-simmered beef and pork Bolognese, velvety nutmeg béchamel, and blistered aged Parmigiano-Reggiano baked to golden perfection.</p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="menu-item" data-reveal="up">
+          <div class="item-img">
+            <img src="images/Fettuccine Alfredo.jpg" alt="Fettuccine Alfredo">
+          </div>
+          <div class="item-details">
+            <div class="item-header">
+              <h3 class="item-title">Fettuccine Alfredo</h3>
+              <span class="item-price">$28</span>
+            </div>
+            <p class="item-desc">Silky house-cut egg fettuccine tossed in a rich emulsion of cultured sweet butter, 24-month aged Parmigiano-Reggiano, freshly cracked black Tellicherry pepper, and a hint of roasted garlic.</p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="menu-item" data-reveal="up">
+          <div class="item-img">
+            <img src="images/gelato.jpg" alt="Gelato">
+          </div>
+          <div class="item-details">
+            <div class="item-header">
+              <h3 class="item-title">Neapolitan Gelato</h3>
+              <span class="item-price">$15</span>
+            </div>
+            <p class="item-desc">Three handcrafted scoops of dark chocolate, Madagascar vanilla bean, and wild strawberry gelato, plated with warm fudgy brownie bites, fresh sliced strawberries, toasted chopped hazelnuts, crisp waffle and chocolate-swirl wafers, and a rich drizzle of dark chocolate, salted caramel, and berry coulis.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Bottom Action Button -->
+    <div class="menu-cta-wrapper" data-reveal="up">
+      <a href="#full-menu" class="btn-warm-cream">
+        Explore the Full Menu <span class="arrow">&rarr;</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Reservations Section -->
+<section id="reservations" class="reservations-section">
+  <div class="reservations-container">
+    
+    <!-- Left Column: Reservation Form Card -->
+    <div class="reservation-card" data-reveal="left">
+      <span class="res-eyebrow">RESERVATIONS</span>
+      <h2 class="res-heading">Book Your Table</h2>
+      <p class="res-subtext">Join us for an authentic Italian dining experience.</p>
+
+      <form id="bookingForm" class="booking-form">
+        <div class="form-group">
+          <label for="guestName">Full Name</label>
+          <div class="input-wrapper">
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <input type="text" id="guestName" name="guestName" placeholder="Full Name" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="resDate">Date</label>
+          <div class="input-wrapper">
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            <input type="date" id="resDate" name="resDate" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="resTime">Time</label>
+          <div class="input-wrapper">
+            <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <select id="resTime" name="resTime" required>
+              <option value="" disabled selected>Select Time</option>
+              <option value="5:00 PM">5:00 PM</option>
+              <option value="6:00 PM">6:00 PM</option>
+              <option value="7:00 PM">7:00 PM</option>
+              <option value="8:00 PM">8:00 PM</option>
+              <option value="9:00 PM">9:00 PM</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="guestCount">Guests</label>
+          <div class="input-wrapper">
+            <select id="guestCount" name="guestCount" class="no-icon-select" required>
+              <option value="2 Guests" selected>2 Guests</option>
+              <option value="1 Guest">1 Guest</option>
+              <option value="3 Guests">3 Guests</option>
+              <option value="4 Guests">4 Guests</option>
+              <option value="5 Guests">5 Guests</option>
+              <option value="6 Guests">6 Guests</option>
+              <option value="7 Guests">7 Guests</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-reserve">
+          Reserve a Table <span class="arrow">&rarr;</span>
+        </button>
+
+        <p id="bookingStatus" class="booking-status" aria-live="polite"></p>
+      </form>
+
+      <p class="large-party-note">For parties of 8 or more, please call (555) 019-2834.</p>
+    </div>
+
+    <!-- Right Column: Patio Photo & Hours/Location -->
+    <div class="reservation-visual" data-reveal="right">
+      <div class="patio-image-box">
+        <img src="images/Outdoor.jpeg" alt="Candlelit outdoor courtyard dining at Borcelle">
+        <div class="patio-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+          </svg>
+          <span>Outdoor Patio &amp; Dining Room Available</span>
+        </div>
+      </div>
+
+      <div class="venue-details">
+        <div class="venue-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          <span>Mon &ndash; Thu: 5:00 PM &ndash; 10:00 PM | Fri &ndash; Sun: 4:30 PM &ndash; 11:00 PM</span>
+        </div>
+        <div class="venue-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span>124 Via della Trattoria, Historic District</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+ <!-- Footer Section -->
+<footer class="site-footer">
+  <div class="footer-container">
+    
+    <!-- Main 4-Column Grid -->
+    <div class="footer-grid">
+      
+      <!-- Column 1: Brand, Tagline & Socials -->
+      <div class="footer-brand" data-reveal="up">
+        <a href="#" class="footer-logo">
+          <img src="images/white-logo.png" alt="Borcelle Trattoria Logo" class="footer-logo-img">
+          <div class="footer-brand-text">
+            <span class="footer-brand-name">BORCELLE</span>
+            <span class="footer-brand-sub">TRATTORIA</span>
+          </div>
+        </a>
+
+        <p class="footer-tagline">
+          Bringing the heart of traditional wood-fired Neapolitan cuisine and warm hospitality to your table since 1994.
+        </p>
+
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#" aria-label="Facebook" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a href="#" aria-label="Reviews" class="social-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="9" cy="12" r="3"></circle>
+              <circle cx="15" cy="12" r="3"></circle>
+              <path d="M3 10c2-3 16-3 18 0"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Column 2: Explore (Underlined Links) -->
+      <div class="footer-col" data-reveal="up">
+        <h3 class="footer-heading">EXPLORE</h3>
+        <ul class="footer-links">
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#menu-featured">Featured Menu</a></li>
+          <li><a href="#reservations">Book a Table</a></li>
+          <li><a href="#menu-featured">Order Online</a></li>
+          <li><a href="#reservations">Gift Cards</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Hours & Contact -->
+      <div class="footer-col" data-reveal="up">
+        <h3 class="footer-heading">HOURS &amp; CONTACT</h3>
+        <p class="footer-info">
+          Mon &ndash; Thu: 5:00 PM &ndash; 10:00 PM<br>
+          Fri &ndash; Sun: 4:30 PM &ndash; 11:00 PM
+        </p>
+        <p class="footer-info">
+          <a href="tel:+15550192834" class="contact-link">(555) 019-2834</a>
+        </p>
+        <p class="footer-info">
+          <a href="mailto:ciao@borcellerestaurant.com" class="contact-link">ciao@borcellerestaurant.com</a>
+        </p>
+      </div>
+
+      <!-- Column 4: Location & Newsletter -->
+      <div class="footer-col" data-reveal="up">
+        <h3 class="footer-heading">LOCATION</h3>
+        <p class="footer-info">
+          124 Via della Trattoria<br>
+          Historic District, Borcelle
+        </p>
+
+        <p class="newsletter-label">Join Our Table</p>
+        <form id="newsletterForm" class="newsletter-box">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email" aria-label="Enter your email" required>
+          <button type="submit" class="btn-arrow-submit" aria-label="Subscribe">&rarr;</button>
+        </form>
+        <p id="newsletterStatus" class="newsletter-status" aria-live="polite"></p>
+      </div>
+
+    </div>
+
+    <!-- Bottom Copyright & Legal Bar -->
+    <div class="footer-bottom" data-reveal="up">
+      <p class="copyright">&copy; 2026 Borcelle Trattoria. All rights reserved.</p>
+      <div class="legal-links">
+        <a href="#">Privacy Policy</a>
+        <span>&middot;</span>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+  const menuToggle = document.querySelector(".menu-toggle");
+  const primaryNavigation = document.querySelector("#primary-navigation");
+
+  const closeNavigation = () => {
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open navigation menu");
+    primaryNavigation.classList.remove("is-open");
+  };
+
+  menuToggle.addEventListener("click", () => {
+    const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+    menuToggle.setAttribute("aria-expanded", String(!isOpen));
+    menuToggle.setAttribute("aria-label", isOpen ? "Open navigation menu" : "Close navigation menu");
+    primaryNavigation.classList.toggle("is-open", !isOpen);
+  });
+
+  primaryNavigation.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", closeNavigation);
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
+      closeNavigation();
+      menuToggle.focus();
+    }
+  });
+
+  const revealElements = [...document.querySelectorAll("[data-reveal]")];
+  revealElements.forEach((element) => {
+    const siblings = [...element.parentElement.children].filter((sibling) => sibling.hasAttribute("data-reveal"));
+    const delay = Math.min(siblings.indexOf(element) * 90, 270);
+    element.style.setProperty("--reveal-delay", `${delay}ms`);
+  });
+
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        entry.target.classList.toggle("is-visible", entry.isIntersecting);
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+
+    revealElements.forEach((element) => revealObserver.observe(element));
+  } else {
+    revealElements.forEach((element) => element.classList.add("is-visible"));
+  }
+</script>
+</body>
+</html>
